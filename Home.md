@@ -9,3 +9,9 @@ Please start filling this wiki in with useful content, e.g.
 Also, if different people can provide nice looking screenshots of a recent version of vmail running on their system, please upload the images somewhere here. If we get three good ones I'll replace the current ones on the vmail website with them.
 
 More syntax coloring customization features are coming, so the screenshots should get more interesting as time goes by.
+
+## Tips
+
+* [Shell function to support multiple accounts for vmail using one command](https://gist.github.com/743626)
+
+
