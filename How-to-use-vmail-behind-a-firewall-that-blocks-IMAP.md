@@ -1,5 +1,3 @@
-## Additional configuration options
-
 The default IMAP server vmail uses is `imap.gmail.com` and the default port is
 `993`. If you want to change these values, e.g, because you are behind a
 firewall which blocks IMAP, you can change these values by adding two lines in
