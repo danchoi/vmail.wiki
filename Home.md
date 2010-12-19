@@ -13,6 +13,6 @@ More syntax coloring customization features are coming, so the screenshots shoul
 ## Tips
 
 * [[How to use elinks to display HTML parts of emails]]
-* [Shell function to support multiple accounts for vmail using one command](https://gist.github.com/743626)
+* [How can I quickly switch between multiple accounts?](https://gist.github.com/743626)
 * [[How to use vmail behind a firewall that blocks IMAP]]
 
