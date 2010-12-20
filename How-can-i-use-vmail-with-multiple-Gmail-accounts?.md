@@ -15,7 +15,4 @@ Note that you can start up multiple instances of vmail in different terminal win
 
 [1]:https://gist.github.com/743626
 
-
-
-
-
+Someday vmail will be able to switch between multiple Gmail accounts in the same Vim session.
