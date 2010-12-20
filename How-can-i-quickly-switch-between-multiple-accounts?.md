@@ -9,7 +9,7 @@ And then start up `vmail` with either of these commands, depending on which acco
 
     vmail -c vmailrc-personal
 
-[joefiorin](https://github.com/joefiorini) contributed [a gist][1] to make invoking vmail on different accounts even more concise. (This version assumes you are using Ruby via `rvm`.)
+[joefiorin](https://github.com/joefiorini) contributed [a gist][1] to make invoking vmail on different accounts even more concise. (This version assumes you have `rvm`.)
 
 [1]:https://gist.github.com/743626
 
