@@ -1,4 +1,4 @@
-You can have `vmail` use a specific configuration file on startup with the `-c` flag. So to use multiple accounts, just create multiple `vmailrc` config files, e.g.
+You can have vmail use a specific configuration file on startup with the `-c` flag. So to use multiple accounts, just create multiple `vmailrc` config files, e.g.
 
 * `vmailrc-business`
 * `vmailrc-personal`
