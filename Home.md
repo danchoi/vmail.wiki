@@ -9,6 +9,6 @@ Please start filling this wiki in with useful content, e.g.
 ## Tips
 
 * [[How to use elinks to display HTML parts of emails]]
-* [[How can I quickly switch between multiple accounts?]]
+* [[How can i use vmail with multiple Gmail accounts?]]
 * [[How to use vmail behind a firewall that blocks IMAP]]
 
