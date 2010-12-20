@@ -9,7 +9,7 @@ And then start up `vmail` with either of these commands, depending on which acco
 
     vmail -c vmailrc-personal
 
-Note that you can start up multiple instances of vmail in different terminal windows, each with a different configuration.
+Note that you can start up multiple instances of vmail in different terminal windows, each configured with a different Gmail account.
 
 [joefiorin](https://github.com/joefiorini) contributed [a gist][1] to make invoking vmail on different accounts even more concise. (This version assumes you have `rvm`.)
 
