@@ -1,0 +1,19 @@
+You can have `vmail` use a specific configuration file on startup with the `-c` flag. So to use multiple accounts, just create multiple `vmailrc` config files, e.g.
+
+* `vmailrc-business`
+* `vmailrc-personal`
+
+And then start up `vmail` with either of these commands, depending on which account you want to use:
+
+    vmail -c vmailrc-business
+
+    vmail -c vmailrc-personal
+
+[joefiorin](https://github.com/joefiorini) contributed [a gist][1] to make invoking vmail on different accounts even more concise. (This version assumes `rvm` is on your system.)
+
+[1]:https://gist.github.com/743626
+
+
+
+
+
