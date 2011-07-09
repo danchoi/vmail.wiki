@@ -6,7 +6,7 @@ Please start filling this wiki in with useful content, e.g.
 * customization tips for different workflows
 * whatever else might be useful
 
-## How to use Vmail with another IMAP provide and SMTP server
+## How to use Vmail with another IMAP server and SMTP server
 
 Set the following fields in your `.vmailrc`:
 
