@@ -6,12 +6,6 @@ Please start filling this wiki in with useful content, e.g.
 * customization tips for different workflows
 * whatever else might be useful
 
-## Tips
-
-* [[How to use elinks to display HTML parts of emails]]
-* [[How to use vmail with multiple Gmail accounts]]
-* [[How to use vmail behind a firewall that blocks IMAP]]
-
 ## How to use Vmail with another IMAP provide and SMTP server
 
 Set the following fields in your `.vmailrc`:
@@ -21,3 +15,10 @@ Set the following fields in your `.vmailrc`:
     smtp_server: 
     smtp_port: 
     smtp_domain: 
+
+
+## Other Tips
+
+* [[How to use elinks to display HTML parts of emails]]
+* [[How to use vmail with multiple Gmail accounts]]
+* [[How to use vmail behind a firewall that blocks IMAP]]
