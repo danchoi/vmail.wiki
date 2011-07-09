@@ -12,3 +12,12 @@ Please start filling this wiki in with useful content, e.g.
 * [[How to use vmail with multiple Gmail accounts]]
 * [[How to use vmail behind a firewall that blocks IMAP]]
 
+## How to use Vmail with another IMAP provide and SMTP server
+
+Set the following fields in your `.vmailrc`:
+
+    server:
+    port:
+    smtp_server: 
+    smtp_port: 
+    smtp_domain: 
