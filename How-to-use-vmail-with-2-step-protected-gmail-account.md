@@ -1,0 +1,1 @@
+To use vmail with gmail under 2-step verification, you need to [create an application-specific password](http://support.google.com/accounts/bin/answer.py?hl=en&answer=185833), and use that as the password in your .vmailrc configuration file.
