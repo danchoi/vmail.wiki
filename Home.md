@@ -22,3 +22,4 @@ Set the following fields in your `.vmailrc`:
 * [[How to use elinks to display HTML parts of emails]]
 * [[How to use vmail with multiple Gmail accounts]]
 * [[How to use vmail behind a firewall that blocks IMAP]]
+* [[How to use vmail with 2-step protected gmail account]]
