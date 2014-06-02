@@ -11,3 +11,14 @@ mailbox_aliases:
 ```
 
 As of now Vmail needs atleast the `sent` and `trash` aliases to correctly point to the name of the respective Gmail mailboxes. The rest can be skipped.
+
+#### English(UK)
+
+English(UK) gmail accounts use `Bin` instead of `Trash`. Thus these vmail accounts would need to define the alias for `trash`.
+
+```
+mailbox_aliases:
+  trash: Bin
+```
+
+**Note:** Mailbox names are case sensitive.
