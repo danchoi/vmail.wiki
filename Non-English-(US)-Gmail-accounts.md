@@ -14,7 +14,7 @@ As of now Vmail needs atleast the `sent` and `trash` aliases to correctly point 
 
 #### English(UK)
 
-English(UK) gmail accounts use `Bin` instead of `Trash`. Thus these vmail accounts would need to define the alias for `trash`.
+English(UK) gmail accounts use `Bin` instead of `Trash`. Thus the corresponding Vmail accounts would need to define an alias for `trash`.
 
 ```
 mailbox_aliases:
