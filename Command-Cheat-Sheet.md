@@ -47,7 +47,7 @@ Tip: If you first select a range of text with hyperlinks in it, both `,o` and `,
 
 ## Switching mailboxes
 
-* `,m` -> Display swithc mailbox list
+* `,m` -> Display switch mailbox list
 * `C-p` and `C-n` -> move you up and down the match list
 * `C-e` -> closes the match list and lets you continue typing
 * `C-u` -> when the match list is active, cycles forward through the match list and what you've typed so far; when the match list is inactive, erases what you've typed.
