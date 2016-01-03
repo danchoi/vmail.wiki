@@ -25,10 +25,10 @@ mailbox_aliases:
 
 ##### How do I find the aliases for my Gmail account?
 
-You need to tail the **vmail.log** file while starting up vmail. You should see an output similar to the following:
+You need to tail the **vmail.log** file while starting up vmail. Look for a line like the following:
 
 ```
 D, [2016-01-03T12:05:02.956451 #21048] DEBUG -- : [INBOX POLLER]: Loaded mailboxes: ["INBOX", "Payslips", "Personal", "Receipts", "Travel", "Work", "[Gmail]/All Mail", "[Gmail]/Bin", "[Gmail]/Drafts", "[Gmail]/Important", "[Gmail]/Sent Mail", "[Gmail]/Spam", "[Gmail]/Starred"].inspect
 ```
 
-The names prefixed by **[Gmail]/** are Gmail aliases for your account.
+The names prefixed by **[Gmail]/** are the Gmail aliases for your account.
