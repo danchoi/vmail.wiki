@@ -24,3 +24,4 @@ Set the following fields in your `.vmailrc`:
 * [[How to use vmail behind a firewall that blocks IMAP]]
 * [[How to use vmail with 2-step protected gmail account]]
 * [[Command Cheat Sheet]]
+* [[Simple Auto Update Without VIM Clientserver]]
