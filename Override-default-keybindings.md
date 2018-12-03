@@ -1,6 +1,4 @@
-Vmail mappings are bound to `<Plug>` functions. Lets take the example of the **next message** mapping.
-
-https://github.com/danchoi/vmail/blob/9ccbb5989bdb91d108bf974186935da5b863fa23/lib/vmail.vim#L864-L879
+Vmail mappings are bound to `<Plug>` functions. Lets take the example of the [next message](https://github.com/danchoi/vmail/blob/9ccbb5989bdb91d108bf974186935da5b863fa23/lib/vmail.vim#L864-L879) mapping.
 
 ```viml
  if !hasmapto('<Plug>VmailMessageWindow_ShowNext')
