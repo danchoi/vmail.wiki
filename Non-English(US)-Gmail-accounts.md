@@ -2,12 +2,12 @@ Vmail needs to know your Gmail account mailbox names for certain operations. If 
 
 ```
 mailbox_aliases:
-  all: Alle Nachrichten
-  drafts: Entwürfe
-  sent: Gesendet
-  starred: Markiert
-  trash: Papierkorb
-  important: Wichtig
+  all: ['Alle Nachrichten']
+  drafts: [Entwürfe]
+  sent: [Gesendet]
+  starred: [Markiert]
+  trash: [Papierkorb]
+  important: [Wichtig]
 ```
 
 As of now Vmail needs atleast the `sent` and `trash` aliases to correctly point to the name of the respective Gmail mailboxes. The rest can be skipped.
@@ -18,7 +18,7 @@ English(UK) gmail accounts use `Bin` instead of `Trash`. Thus the corresponding 
 
 ```
 mailbox_aliases:
-  trash: Bin
+  trash: [Bin]
 ```
 
 **Note:** Mailbox names are case sensitive.
