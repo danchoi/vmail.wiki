@@ -16,6 +16,10 @@ Set the following fields in your `.vmailrc`:
     smtp_port: 
     smtp_domain: 
 
+### [bovine3dom](https://github.com/bovine3dom) [reports](https://github.com/danchoi/vmail/issues/157) that Outlook requires an additional field:
+
+    authentication: login
+
 
 ## Other Tips
 
